@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Endless Love</title>
+  <style>
+    body {
+      background-color: #ffe6f0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+      color: #ff0066;
+      font-size: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div id="loveText"></div>
+
+  <script>
+    window.onload = function() {
+      setInterval(function() {
+        document.getElementById('loveText').innerHTML += "I love you ❤️<br>";
+      }, 500);
+    }
+  </script>
+</body>
+</html>
